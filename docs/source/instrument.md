@@ -55,7 +55,7 @@ Description of an instrument
 
 | Field | Type | Title (Description) |
 |-------|------|-------------|
-| `location` | `Optional[str]` | Location (Location of the instrument) |
+| `location` | `Optional[str]` | Location (Room number where the instrument is located. For example "447", but not "room 447" or "left side of 447" or "foraging training room") |
 | `instrument_name` | `str` | Instrument name (Unique instrument name) |
 | `modification_date` | `datetime.date` | Date of modification (Date of the last change to the instrument, hardware addition/removal, calibration, etc.) |
 | `modalities` | List[[Modality](biodata_models/modalities.md#modality)] | Modalities (List of all possible modalities that the instrument is capable of acquiring) |
